@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/css.css">
+    <script src="js/script.js" defer></script>
+
+    <title>Cadastro | Grand Line</title>
+</head>
+
+<body>
+
+    <div id="divPai">
+
+        <div id="logo"></div>
+
+        <div id="divmenor">
+            <div id="login">
+
+                <form class="form" id="formCadastro">
+
+                    <div class="campo">
+                        <label class="caixas" for="primeironome">
+                            Nome:
+                        </label>
+
+                        <input
+                            type="text"
+                            id="primeironome"
+                            name="primeironome"
+                            placeholder="Como gostaria de ser chamado?"
+                            required
+                            autofocus
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label class="caixas" for="email">
+                            E-mail:
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Insira seu e-mail"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label class="caixas" for="senha">
+                            Senha:
+                        </label>
+
+                        <div class="senha-container">
+                            <input
+                                type="password"
+                                id="senha"
+                                name="senha"
+                                placeholder="Crie uma senha forte"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="mostrarSenha"
+                                onclick="mostrarSenha('senha', this)"
+                            >
+                                Mostrar
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="campo">
+                        <label class="caixas" for="confirmarSenha">
+                            Confirme sua senha:
+                        </label>
+
+                        <div class="senha-container">
+                            <input
+                                type="password"
+                                id="confirmarSenha"
+                                name="confirmarSenha"
+                                placeholder="Confirme sua senha"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="mostrarSenha"
+                                onclick="mostrarSenha('confirmarSenha', this)"
+                            >
+                                Mostrar
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Mensagem de erro -->
+                    <p id="mensagemErro" aria-live="polite"></p>
+
+                    <button id="botao" type="submit">
+                        Entrar na Grand Line!
+                    </button>
+
+                </form>
+
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
